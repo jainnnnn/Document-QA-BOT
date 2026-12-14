@@ -2,7 +2,7 @@
 
 Ask questions about your PDFs and get answers with file and page citations.
 
-## What changed (beginner-friendly)
+## Key Features
 
 1. **Two jobs, no confusion**
    - First we *index* documents: read PDFs, cut them into small chunks, and save them in a local database.
@@ -133,7 +133,6 @@ documents/         input PDFs
 chroma_db/         saved vector database (rebuilt by /reindex)
 test_pdf.py        inspect PDF extraction
 test_retrieval.py  inspect retrieval on a temporary database
-PROJECT_LEARNING_PROMPT.md  prompt for learning the project with an AI mentor
 ```
 
 ## Limitations and next steps
