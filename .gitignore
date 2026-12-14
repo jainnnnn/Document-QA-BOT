@@ -1,0 +1,12 @@
+﻿.env
+.venv/
+__pycache__/
+*.pyc
+chroma_db/
+
+# Local documents (PDFs may be personal or copyrighted)
+documents/*.pdf
+
+# OS/editor junk
+.DS_Store
+Thumbs.db
