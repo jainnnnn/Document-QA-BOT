@@ -141,5 +141,4 @@ test_retrieval.py  inspect retrieval on a temporary database
 - Tables, formulas, and images are not understood.
 - Fixed 1000-character chunks can split an explanation across two chunks.
 - The small local embedding model can miss synonyms and cross-document ambiguity.
-- Evaluation is not measured yet: a 20-question set with Hit Rate@K / Recall@K and a chunk-size comparison is the next milestone.
 - No conversation memory: every question is answered independently.
