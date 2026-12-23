@@ -135,6 +135,18 @@ test_pdf.py        inspect PDF extraction
 test_retrieval.py  inspect retrieval on a temporary database
 ```
 
+## Screenshots
+
+<img width="1917" height="1078" alt="Screenshot 2026-12-23 231753" src="https://github.com/user-attachments/assets/c31c8aa8-45eb-4c14-83cf-6f2051bdb56d" />
+
+<img width="1917" height="1078" alt="Screenshot 2026-12-23 230902" src="https://github.com/user-attachments/assets/4d0cecfa-ff4d-47cf-9f27-e2209f0434eb" />
+
+<img width="1917" height="1078" alt="Screenshot 2026-12-23 231151" src="https://github.com/user-attachments/assets/608be3b5-797d-4277-8760-ecb96dc4dec5" />
+
+<img width="1917" height="1078" alt="Screenshot 2026-12-23 232251" src="https://github.com/user-attachments/assets/cda1a0c2-e968-4c8b-9a80-cef75cd04525" />
+
+
+
 ## Limitations and next steps
 
 - Scanned PDFs (images of text) need OCR; this project only extracts embedded text.
