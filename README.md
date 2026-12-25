@@ -147,10 +147,15 @@ test_retrieval.py  inspect retrieval on a temporary database
 
 
 
-## Limitations and next steps
+## Limitations
 
 - Scanned PDFs (images of text) need OCR; this project only extracts embedded text.
 - Tables, formulas, and images are not understood.
 - Fixed 1000-character chunks can split an explanation across two chunks.
 - The small local embedding model can miss synonyms and cross-document ambiguity.
 - No conversation memory: every question is answered independently.
+
+
+## Future Enhancements
+
+- **Automated RAG evaluation (evals):** Build a labeled QA test set (e.g., 20–30 questions across the PDFs, including out-of-scope questions) to measure retrieval metrics like **Hit Rate@K** / **Recall@K**, citation accuracy, and refusal accuracy—and use it to compare chunking strategies and embedding models (e.g., via Ragas or a lightweight Python script).
